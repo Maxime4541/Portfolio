@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300" role="img" aria-label="Terminal BTS SIO Maxime">
+  <rect width="300" height="300" rx="20" fill="#1e293b"/>
+  <circle cx="36" cy="34" r="6" fill="#ef4444"/>
+  <circle cx="56" cy="34" r="6" fill="#f59e0b"/>
+  <circle cx="76" cy="34" r="6" fill="#10b981"/>
+  <text x="100" y="39" fill="#94a3b8" font-family="Courier New, monospace" font-size="13">maxime@bts-sio</text>
+  <rect x="24" y="56" width="252" height="220" rx="10" fill="#0f172a"/>
+  <text x="40" y="92" fill="#38bdf8" font-family="Courier New, monospace" font-size="14">$ whoami</text>
+  <text x="40" y="116" fill="#ffffff" font-family="Courier New, monospace" font-size="14">Maxime - EFREI Paris</text>
+  <text x="40" y="152" fill="#38bdf8" font-family="Courier New, monospace" font-size="14">$ skills</text>
+  <text x="40" y="176" fill="#6ee7b7" font-family="Courier New, monospace" font-size="13">- Linux / Apache / SQL</text>
+  <text x="40" y="200" fill="#6ee7b7" font-family="Courier New, monospace" font-size="13">- Cisco VLAN / ACL</text>
+  <text x="40" y="224" fill="#6ee7b7" font-family="Courier New, monospace" font-size="13">- GLPI / Cyber / Web</text>
+</svg>

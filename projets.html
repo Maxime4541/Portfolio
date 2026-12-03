@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projets &amp; E5 | Maxime — Portfolio BTS SIO</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo"><span class="badge">BTS SIO</span> Maxime</a>
+      <nav aria-label="Menu principal">
+        <ul class="nav-links">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="parcours.html">Parcours</a></li>
+          <li><a href="projets.html" aria-current="page">Projets &amp; E5</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="container">
+        <h1>Projets &amp; Valorisation de compétences (E5)</h1>
+        <p>Présentation détaillée de mes réalisations techniques : besoin initial, outils utilisés, étapes clés et résultats obtenus.</p>
+
+        <!-- LIVRABLE 7 : VALORISATION DE LA COMPÉTENCE C17 -->
+        <article id="projet-glpi" class="box">
+          <h2>1. Déploiement d'un serveur web et de GLPI (Compétence C17)</h2>
+          <p><strong>Besoin initial :</strong> La PME <em>Atelier Numérique</em> (6 personnes, sans service informatique) souhaitait héberger sur un serveur Linux vierge son site vitrine et un outil de gestion des incidents (GLPI) pour remplacer les demandes par e-mail et papier.</p>
+          <p><strong>Outils et technologies :</strong> VM Debian/Ubuntu, Apache2 (VirtualHosts), PHP, MariaDB, GLPI, Git.</p>
+          <h3>Étapes de réalisation :</h3>
+          <ol>
+            <li>Réalisation du schéma d'architecture client/serveur (flux HTTP port 80 et SQL local port 3306).</li>
+            <li>Installation d'Apache2 et déploiement du site statique dans <code>/var/www/atelier-numerique</code> avec son hôte virtuel dédié (<code>ServerName</code> et <code>DocumentRoot</code>).</li>
+            <li>Création d'une base MariaDB dédiée <code>glpi</code> et d'un utilisateur <code>glpi_user@localhost</code> aux droits restreints à cette seule base (principe du moindre privilège).</li>
+            <li>Déploiement de GLPI dans <code>/var/www/glpi</code>, suppression de <code>info.php</code>, purge des comptes de démonstration (<code>post-only</code>, <code>tech</code>, <code>normal</code>) et rédaction du dossier d'installation client.</li>
+          </ol>
+          <pre>CREATE DATABASE glpi CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+CREATE USER 'glpi_user'@'localhost' IDENTIFIED BY '&lt;motdepasse&gt;';
+GRANT ALL PRIVILEGES ON glpi.* TO 'glpi_user'@'localhost';
+FLUSH PRIVILEGES;</pre>
+          <p><strong>Difficultés et solutions :</strong> Ajustement des permissions du répertoire <code>/var/www/glpi</code> pour l'utilisateur système <code>www-data</code> et configuration de la résolution de noms dans <code>/etc/hosts</code>. Ce projet m'a appris à cloisonner les services et documenter une infrastructure exploitable par un tiers.</p>
+        </article>
+
+        <article id="projet-reseau" class="box">
+          <h2>2. Conception et sécurisation d'un réseau d'entreprise multi-VLAN</h2>
+          <p><strong>Besoin initial :</strong> Segmenter le réseau d'une entreprise par services (Utilisateurs VLAN 10/20, Serveurs VLAN 50, Invités VLAN 90, Administration VLAN 100) et sécuriser les échanges.</p>
+          <p><strong>Technologies :</strong> Cisco Packet Tracer, Switchs 2960, Routeur 2911 (802.1Q), DHCP, DNS interne, ACLs étendues, DHCP Snooping et Dynamic ARP Inspection (DAI).</p>
+          <p><strong>Résultat :</strong> Attribution IP dynamique par VLAN, résolution DNS interne fonctionnelle et blocage des flux interdits validé par tests de connectivité.</p>
+        </article>
+
+        <article id="projet-securite" class="box">
+          <h2>3. Audit d'injections SQL et sécurisation applicative</h2>
+          <p><strong>Besoin initial :</strong> Identifier et corriger une faille d'injection SQL sur un formulaire d'authentification développé en Python et SQLite.</p>
+          <p><strong>Résultat :</strong> Remplacement de la concaténation de chaînes SQL par des requêtes paramétrées, neutralisant toute tentative de contournement d'authentification.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-flex">
+      <span>© 2026 Maxime — Portfolio BTS SIO (Épreuve E5)</span>
+      <a href="mentions-legales.html">Mentions légales &amp; RGPD</a>
+    </div>
+  </footer>
+</body>
+</html>

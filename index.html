@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maxime | Portfolio BTS SIO (Épreuve E5)</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo"><span class="badge">BTS SIO</span> Maxime</a>
+      <nav aria-label="Menu principal">
+        <ul class="nav-links">
+          <li><a href="index.html" aria-current="page">Accueil</a></li>
+          <li><a href="parcours.html">Parcours</a></li>
+          <li><a href="projets.html">Projets &amp; E5</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>Maxime — Étudiant en BTS SIO (Alternance)</h1>
+          <p>
+            Bienvenue sur mon portfolio professionnel. Étudiant en 1<sup>re</sup> année de BTS Services Informatiques aux Organisations à l'EFREI Paris, je conçois et administre des environnements Linux, des réseaux sécurisés et des outils métiers pour l'épreuve E5.
+          </p>
+          <div class="btn-group">
+            <a href="projets.html" class="btn btn-primary">Voir mes réalisations</a>
+            <a href="parcours.html" class="btn btn-outline">Mon parcours</a>
+          </div>
+        </div>
+        <div>
+          <img src="assets/img/avatar-maxime.svg" alt="Illustration terminal présentant les compétences de Maxime">
+        </div>
+      </div>
+    </section>
+
+    <section class="section-white">
+      <div class="container">
+        <h2>Compétences principales</h2>
+        <div class="grid-3">
+          <article class="card">
+            <div>
+              <h3>Systèmes &amp; Services Linux</h3>
+              <p>Installation de serveurs Debian/Ubuntu, configuration Apache2 (VirtualHosts), PHP et bases de données MariaDB.</p>
+            </div>
+            <div class="tags">
+              <span class="tag">Debian / Ubuntu</span>
+              <span class="tag">Apache2</span>
+              <span class="tag">MariaDB</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <h3>Réseaux &amp; Sécurité</h3>
+              <p>Segmentation VLAN, routage inter-VLAN, services DHCP/DNS, filtrage par ACL et protection DHCP Snooping / DAI.</p>
+            </div>
+            <div class="tags">
+              <span class="tag">Cisco</span>
+              <span class="tag">VLAN / ACL</span>
+              <span class="tag">DHCP / DNS</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <h3>Support, Web &amp; Git</h3>
+              <p>Gestion de parc et tickets sous GLPI, intégration HTML5/CSS3 responsive et versionnage de code sur GitHub.</p>
+            </div>
+            <div class="tags">
+              <span class="tag">GLPI</span>
+              <span class="tag">HTML / CSS</span>
+              <span class="tag">Git / GitHub</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>Aperçu de mes projets (Épreuve E5)</h2>
+        <div class="grid-3">
+          <article class="card">
+            <div>
+              <img src="assets/img/projet-glpi.svg" alt="Schéma architecture Apache, MariaDB et GLPI">
+              <h3>Infrastructure Web &amp; GLPI</h3>
+              <p>Déploiement d'un serveur Linux avec site vitrine et outil de ticketing GLPI sur hôtes virtuels dédiés.</p>
+            </div>
+            <a href="projets.html#projet-glpi" class="btn btn-primary">Détails du projet</a>
+          </article>
+
+          <article class="card">
+            <div>
+              <img src="assets/img/projet-reseau.svg" alt="Topologie réseau d'entreprise multi-VLAN">
+              <h3>Réseau Multi-VLAN Sécurisé</h3>
+              <p>Architecture segmentée sous Cisco Packet Tracer avec routage inter-VLAN, DNS/DHCP et ACLs.</p>
+            </div>
+            <a href="projets.html#projet-reseau" class="btn btn-primary">Détails du projet</a>
+          </article>
+
+          <article class="card">
+            <div>
+              <img src="assets/img/projet-securite.svg" alt="Remédiation des injections SQL">
+              <h3>Audit &amp; Remédiation SQLi</h3>
+              <p>Correction de failles d'injection SQL et XSS sur une application Python/SQLite par requêtes préparées.</p>
+            </div>
+            <a href="projets.html#projet-securite" class="btn btn-primary">Détails du projet</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section-white">
+      <div class="container">
+        <h2>Me contacter</h2>
+        <p>Vous pouvez me joindre directement par courrier électronique ou consulter mes profils professionnels :</p>
+        <div class="btn-group">
+          <a href="mailto:maxime.btssio@exemple.fr" class="btn btn-primary">maxime.btssio@exemple.fr</a>
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-flex">
+      <span>© 2026 Maxime — Portfolio BTS SIO (Épreuve E5)</span>
+      <a href="mentions-legales.html">Mentions légales &amp; RGPD</a>
+    </div>
+  </footer>
+</body>
+</html>
